@@ -1,5 +1,7 @@
 http://www.gdub.rocks/
+
 https://issues.gradle.org/browse/GRADLE-2429
+
 https://gist.github.com/dougborg
 
 todo
